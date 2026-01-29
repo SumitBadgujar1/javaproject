@@ -1,0 +1,1 @@
+This show the patterns in java 
